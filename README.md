@@ -23,21 +23,21 @@ Full-resolution comparisons: [People](./assets/ivoe/01_people.png) · [Night veh
 
 ## IVOE Benchmark
 
-**IVOE (Infrared–Visible Over-Exposure)** is a real-world benchmark for evaluating fusion under visible-light saturation. Its annotations focus on targets whose appearance is lost in the visible image but remains distinguishable in the co-registered infrared image.
+**IVOE (Infrared–Visible Over-Exposure)** is a real-world benchmark of **818 aligned infrared–visible image pairs** for evaluating fusion under strong daylight, glare, headlights, night, fog, and snow. Its annotations focus on targets that are obscured in the visible image but remain distinguishable in the co-registered infrared image.
 
 IVOE provides:
 
-- **447** real over-exposed infrared-visible pairs.
-- **3,722** detection boxes across person, bicycle, and car categories.
-- Pixel-level segmentation masks for all **447** pairs.
-- **51.7%** of frames containing a severely blown-out target.
-- **74.1%** of boxes in which infrared preserves more target detail than visible imagery.
+- **818** aligned real-world infrared–visible pairs.
+- **4,512** detection boxes (YOLO format) across person, bicycle, and car categories.
+- Pixel-level segmentation masks for all **818** pairs, shared by the visible and infrared images.
 
 Category distribution:
 
-| Person | Bicycle | Car |
-| ---: | ---: | ---: |
-| 1,993 | 186 | 1,640 |
+| Class | Boxes | Images containing the class | Median box area | Small objects (< 32²) |
+| --- | ---: | ---: | ---: | ---: |
+| Person | 2,002 | 437 | 714 px² | 64% |
+| Bicycle | 189 | 163 | 1,026 px² | 50% |
+| Car | 2,321 | 791 | 1,399 px² | 41% |
 
 ![IVOE benchmark](./assets/figs/ivoe_logo.jpg)
 
@@ -82,7 +82,7 @@ python test_demo.py \
 
 ### Training
 
-Place IVOE under `./datasets/IVOE`, then run:
+Extract `IVOE.zip` to `./datasets/IVOE`, then run:
 
 ```bash
 python train_model.py
@@ -95,8 +95,8 @@ If you find EPOFusion or IVOE useful in your research, please cite:
 ```bibtex
 @article{wang2026epofusion,
   title={EPOFusion: Exposure-aware Progressive Optimization Method for Infrared and Visible Image Fusion},
-  author={Wang, Zhiwei and He, Defeng and Zhao, Li and Zhang, Xiaoqin and Li, Yuxing and Lam, Edmund Y},
-  journal={arXiv preprint arXiv:2603.16130},
+  author={Wang, Zhiwei and He, Defeng and Zhao, Li and Zhang, Xiaoqin and Li, Yuxing and Lam, Edmund Y.},
+  journal={Pattern Recognition},
   year={2026}
 }
 ```
