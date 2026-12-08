@@ -29,7 +29,7 @@ IVOE provides:
 
 - **818** aligned real-world infrared–visible pairs.
 - **4,512** detection boxes (YOLO format) across person, bicycle, and car categories.
-- Pixel-level segmentation masks for all **818** pairs, shared by the visible and infrared images.
+- Pixel-level segmentation masks for all **4,512** annotated instances, one per detection box, shared by the visible and infrared images.
 
 Category distribution:
 
