@@ -93,10 +93,12 @@ python train_model.py
 If you find EPOFusion or IVOE useful in your research, please cite:
 
 ```bibtex
-@article{wang2026epofusion,
-  title={EPOFusion: Exposure-aware Progressive Optimization Method for Infrared and Visible Image Fusion},
-  author={Wang, Zhiwei and He, Defeng and Zhao, Li and Zhang, Xiaoqin and Li, Yuxing and Lam, Edmund Y.},
-  journal={Pattern Recognition},
-  year={2026}
+@article{WANG2026115500,
+  title   = {Exposure-aware progressive optimization method for infrared and visible image fusion},
+  author  = {Wang, Zhiwei and He, Defeng and Zhao, Li and Zhang, Xiaoqin and Li, Yuxing and Lam, Edmund Y.},
+  journal = {Pattern Recognition},
+  pages   = {115500},
+  year    = {2026},
+  doi     = {10.1016/j.patcog.2026.115500}
 }
 ```
