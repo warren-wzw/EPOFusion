@@ -3,7 +3,7 @@
 
 Official project repository for **EPOFusion: Exposure-aware Progressive Optimization for Infrared and Visible Image Fusion**.
 
-[Paper](https://arxiv.org/abs/2603.16130) ·[Project Page](https://warren-wzw.github.io/EPOFusion/) · [IVOE Dataset](https://huggingface.co/datasets/Warren-wzw/IVOE)
+[Paper](https://www.sciencedirect.com/science/article/pii/S0031320326024635) ·[Project Page](https://warren-wzw.github.io/EPOFusion/) · [IVOE Dataset](https://huggingface.co/datasets/Warren-wzw/IVOE)
 
 ## Overview
 
