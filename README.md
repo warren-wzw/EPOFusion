@@ -48,7 +48,6 @@ Download the dataset from [Hugging Face](https://huggingface.co/datasets/Warren-
 | Resource | Download |
 | --- | --- |
 | IVOE dataset | [Hugging Face](https://huggingface.co/datasets/Warren-wzw/IVOE) |
-| EPOFusion checkpoints and results | [Google Drive](https://drive.google.com/drive/folders/1xqN_HHsKdtJNf2SjUSUhvTbi3HRCrBfg?usp=sharing) |
 | MSRS dataset | [Baidu Netdisk](https://pan.baidu.com/s/18q_3IEHKZ48YBy2PzsOtRQ?pwd=MSRS) |
 | FMB dataset | [Google Drive](https://drive.google.com/drive/folders/1T_jVi80tjgyHTQDpn-TjfySyW4CK1LlF) |
 
